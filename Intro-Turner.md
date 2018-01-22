@@ -1,8 +1,4 @@
-<!doctypehtml>
-<htmllang="en">
-<head>
-<metacharset=utf-8"/>
-<title>JanelleTurner4361-7461LearningGoals</title></head><body>Hello all!
+Hello all!
 
 My name is Janelle Turner and I'm from St. Louis, Missouri. I got my BA in History and a minor in Library Science at Missouri State University. 
 
@@ -12,4 +8,4 @@ I'm looking to continue in this field and glad to meet you all.
 
 Random Personal stuff: I love photography, sci-fi, bad reality tv, yoga, hiking and audiobooks while doing chores. 
 
-I'm excited to start this new journey!</body></html>
+I'm excited to start this new journey!
